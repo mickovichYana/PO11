@@ -18,9 +18,10 @@ spec:
     spec:
       containers:
         - name: devops-psu
-          image: mickovichyana/devops-psu:latest
-          ports:
-            - containerPort: 8000
+        image: mickovichyana/devops-psu:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+          - containerPort: 8000
 ---
 apiVersion: v1
 kind: Service
